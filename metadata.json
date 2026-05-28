@@ -1,0 +1,7 @@
+{
+  "name": "InkFlow Handwrite",
+  "description": "A professional handwriting generation tool featuring realistic stroke adjustments, multi-language support, custom copybook grid formats, and high-res PDF/PNG transparent exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
